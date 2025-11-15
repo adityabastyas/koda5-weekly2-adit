@@ -51,6 +51,8 @@ console.log("===========================================");
 (function tasksAdit() {
   try {
     adit.triangleOne(1);
+    adit.triangleOne(2);
+    adit.triangleOne(5);
   } catch (error) {
     console.log(error.message);
   }
