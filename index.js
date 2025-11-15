@@ -39,3 +39,20 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Taks Adit
+ */
+
+import adit from "./tasks/adit/index.js";
+
+console.log("===========================================");
+
+(function tasksAdit() {
+  try {
+    adit.triangleOne(1);
+  } catch (error) {
+    console.log(error.message);
+  }
+})();
+console.log("===========================================");
