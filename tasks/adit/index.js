@@ -1,7 +1,7 @@
 import { processNumber } from "./process-numbers.js";
 
-const func = {
+const func2 = {
   processNumber,
 };
 
-export default func;
+export default func2;

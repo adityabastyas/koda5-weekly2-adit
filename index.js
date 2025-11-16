@@ -48,7 +48,7 @@ import adit from "./tasks/adit/index.js";
 
 console.log("===========================================");
 
-(function taskAdit() {
+(function taskAdit2() {
   //success
   try {
     const angka = [1, 2, 3, 4, 5];
