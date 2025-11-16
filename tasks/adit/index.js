@@ -1,7 +1,7 @@
 import { fetchData } from "./fetch-data.js";
 
-const func = {
+const func4 = {
   fetchData,
 };
 
-export default func;
+export default func4;

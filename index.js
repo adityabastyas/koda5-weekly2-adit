@@ -46,7 +46,7 @@ console.log("===========================================");
 import adit from "./tasks/adit/index.js";
 console.log("===========================================");
 
-(function taskAdit() {
+(function taskAdit4() {
   //then catch
   //  then() menangani hasil sukses dari promise
   // catch() menangani error jika promise gagal
