@@ -1,7 +1,7 @@
 import { buatRentang } from "./buat-rentang.js";
 
-const func = {
+const func3 = {
   buatRentang,
 };
 
-export default func;
+export default func3;

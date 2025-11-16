@@ -46,7 +46,7 @@ console.log("===========================================");
 
 import adit from "./tasks/adit/index.js";
 
-(function taskAdit() {
+(function taskAdit3() {
   //succses
   try {
     const buat = adit.buatRentang(1, 5);
