@@ -1,7 +1,7 @@
 import { triangleOne } from "./triangle-one.js";
 
-const func = {
+const func1 = {
   triangleOne,
 };
 
-export default func;
+export default func1;

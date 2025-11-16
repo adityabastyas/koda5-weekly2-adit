@@ -48,7 +48,7 @@ import adit from "./tasks/adit/index.js";
 
 console.log("===========================================");
 
-(function tasksAdit() {
+(function tasksAdit1() {
   //Success
   try {
     adit.triangleOne(1);
