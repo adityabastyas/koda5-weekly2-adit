@@ -7,7 +7,7 @@ export const triangleOne = (input) => {
   for (let i = 1; i <= input; i++) {
     let baris = "";
     for (let j = 1; j <= i; j++) {
-      baris = baris + j;
+      baris += j + " ";
     }
     console.log(baris);
   }
